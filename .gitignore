@@ -1,0 +1,9 @@
+node_modules/
+.env
+backend/.env
+frontend/.env
+backend/storage/
+backend/.local-db/
+frontend/dist/
+.DS_Store
+Thumbs.db
